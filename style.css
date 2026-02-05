@@ -1,0 +1,12 @@
+body{
+    background-color:bisque;
+    color: teal;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 150px;
+}
+
+h1{
+    font-size: larger;
+    color: violet;
+}
